@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.modernforest.yaara",
+    "sha256_cert_fingerprints": ["BB:EF:A8:B9:40:31:CC:55:D4:E1:E3:5A:14:F6:7B:E6:9B:1A:C8:1F:32:1B:0E:BB:ED:43:E2:29:A3:3D:A2:E5"]
+  }
+}]
